@@ -24,9 +24,9 @@ Hypoxic RNA: SRR4342139
 
 In order to compare the communities in the low and high dissolved oxygen areas I started with pre-processing the reads by checking the quality using FASTQC and trimming the sequences with lower quality. The RNA sequences required trimming and pairing while DNA had a good quality. 
 
-The next step of the analysis IS to run the assembly using megahit which is for more complex NGS reads for the metagenomics data. Quast was used to evaluate the quality of the assemblies. 
+The next step of the analysis Is to run the assembly using Megahit which is for more complex NGS reads for the metagenomics data. Quast was used to evaluate the quality of the assemblies. 
 
-To classify the overlapping sequences of the  metagenomes assembly i ran metabat to get different bins. 
+To classify the overlapping sequences of the metagenomes assembly i ran metabat to get different bins. 
 
 Binning evaluation was implemented to ensure that binning worked properly and to evaluate the content. The evaluation is carried out statistically by the CheckM software. CheckM compares the GC content and the size of the bins. 
 
@@ -43,14 +43,23 @@ The method is implemented using mapping tools BWA for mapping of bacterial DNA f
 
 **Results**
 
+FastQC helped us check the sequence quality of the data. 
 
 
 
+![Screenshot 2025-05-15 at 13 12 33](https://github.com/user-attachments/assets/2ce4f361-ad78-4f14-ad29-8ddeb087ce91)
+
+Figure 1. Sequence quality of Oxic DNA sample SRR4342129.1
+
+![Screenshot 2025-05-15 at 13 13 11](https://github.com/user-attachments/assets/93977dab-133f-4457-932e-9ad917561542)
+
+Figure 2. Sequence quality  Oxic DNA SRR4342129.2
 
 
 
+Figure 3. Sequence quality of Hypoxic DNA sample SRR4342133.1
 
-
+Figure 4. Sequence quality of Hypoxic DNA sample SRR4342133.2
 
 **References**
 1. The Effects: Dead Zones and Harmful Algal Blooms, (2025-02-5), https://www.epa.gov/nutrientpollution/effects-dead-zones-and-harmful-algal-blooms,  visited 2025-05-15
