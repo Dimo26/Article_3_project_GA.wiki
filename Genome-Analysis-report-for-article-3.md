@@ -173,7 +173,6 @@ In bin 5 for the sample SRR4342139 there is a mix of proteins and elongation fac
 
 Plot 4. Bin 5 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
-
 For bin 11, the top 5 expressed genes are metabolically related. 
 
 ![Bin_Bin_11_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/fc95623e-ce37-4a4e-ba09-29a5da423f64)
@@ -207,9 +206,7 @@ Plot 8. Bin 25 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 The initial steps were essential for the analysis as pre-processing has a significant importance on the quality of the following analysis. FASTQC plots show us the improved quality of the trimmed sequences as trimming removes the low quality bases to maintain an overall higher quality of the reads. This can be observed for the RNA samples seen in plots 5 to 12. We can observe that the overall quality increase to a value between 28-40 which indicates a higher Phred score when comparing the pre and post trimming with Trimmomatic. The higher the score the higher the accuracy and lower the error rate. The RNA samples had a reduced GC content as well with a reduction of 1% after trimming. The length of the sequences was also reduced due to the removal of the low quality bases. 
 
 
-The purpose of assembly is is 
-
-Quast gave an overview of the 
+The purpose of assembly is to connect short reads together to assemble a longer chain of reads. This will help us annotate and classify the reads. Quast gave an overview of the contigs and the N50 which describes the config length of which the amount of assemblies are in contigs of that length or longer and the L50 which describes the amount of contigs needed to reach N50. The GC content was 47%. 
 
 Binning of assembled DNA samples was done to group sequences of which By using the binning software Metabat we can classify the overlapping sequences into different organisms. The output will be grouped metagenomic bins. The purpose of this is to filter and group the different bacteria. By using CheckM we could evaluate the  quality of each bin as seen in table 2. The bins with the highest completeness and lowest contamination where chosen for the remaining steps of the experiment. Low contamination ensures that there will be accurate results and the higher completeness indicates that most of the genes belonging to the genome was recovered in the bin. This ensures that each bin is representing an entire genome.The low contamination ensures that there aren't any organisms besides the main one in the bin interfering with the genome. Hence, the lowest completeness value was 76% and the highest contamination value was 0%. 
 
@@ -221,8 +218,7 @@ Activity analysis seen in plots 1-8 represent the 30 top genes expressed by the 
 
 **Conclusion**
 
-
-
+The study was done to investigate the difference between the bacteria found in the oxygen rich and oxygen deprived regions of the Mexican Gulf using the metagenomics and metatranscriptomic data. The experiment had a promising start with preprocessing and assembly but as it got closer to binning, abundance and expression it was clear that binning required additional improvement ahead of the later steps. The experiment requires improvement of binning toggling the parameters to improve binning distributions to increase the amount of high quality bins with low contaminations. This would help us get more species for our analysis as in this case some bins failed activity analysis and some species such as species in bins 5 and 24 didn't have a species registered in the database. Besides the taxonomic information, mapping had low percentage due to the low amount of bins and the low fraction of reads used for mapping. Regarding the species found, the expression of metabolic genes and hypothetical proteins indicate that there are bacteria present regarding environment. 
 
 **References**
 
@@ -232,6 +228,3 @@ Activity analysis seen in plots 1-8 represent the 30 top genes expressed by the 
 
 3.Ian L. Pepper, Terry J. Gentry, Chapter 4 - Earth Environments,
 Editor(s): Ian L. Pepper, Charles P. Gerba, Terry J. Gentry, Environmental Microbiology (Third Edition), Academic Press, 2015, Pages 59-88, ISBN 9780123946263, https://doi.org/10.1016/B978-0-12-394626-3.00004-1.
-
-
-4. 
