@@ -1,5 +1,3 @@
-
-
 **Introduction**
 
 The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”" describes the different bacteria linages in the northern gulf of Mexico and their metabolic roles in the different environments. The Northern gulf of Mexico is also known as the dead zone. The dead zones are areas with extremely low oxygen to the extent that marine life cannot survive. The causes of the dead zones vary, they could be due to pollution or excessive nutrients causing reduced oxygen or an increase of algae blooming reducing sunlight and consuming the oxygen (EPA, 2025). 
@@ -43,25 +41,153 @@ The method is implemented using mapping tools BWA for mapping of bacterial DNA f
 
 **Results**
 
-FastQC helped us check the sequence quality of the data. 
-
+FastQC helped us check the per base sequence quality of the data, where the score between 28-40 is considered excellent quality. In figures 1-4 we can see the quality of the trimmed DNA samples belonging to bacteria living oxic and hypoxic environments. The GC content was 45-46% and the number of sequences for the hypoxic DNA was 29977094 and for the oxic DNA 24055346. 
 
 
 ![Screenshot 2025-05-15 at 13 12 33](https://github.com/user-attachments/assets/2ce4f361-ad78-4f14-ad29-8ddeb087ce91)
 
-Figure 1. Sequence quality of Oxic DNA sample SRR4342129.1
+Figure 1. Sequence quality of bacterial DNA sample SRR4342129.1 in oxic environment. 
 
 ![Screenshot 2025-05-15 at 13 13 11](https://github.com/user-attachments/assets/93977dab-133f-4457-932e-9ad917561542)
 
-Figure 2. Sequence quality  Oxic DNA SRR4342129.2
+Figure 2. Sequence quality of bacterial DNA sample SRR4342129.2 in oxic environment. 
+
+
+![Screenshot 2025-05-15 at 13 16 19](https://github.com/user-attachments/assets/93c59e20-dec4-4ab1-a87d-0586fa8a71a2)
+
+Figure 3. Sequence quality of bacterial DNA sample SRR4342133.1 in hypoxic environment.
+
+
+![Screenshot 2025-05-15 at 13 16 33](https://github.com/user-attachments/assets/a17bdb72-fe20-4a96-831e-46bed8ec4f37)
+
+Figure 4. Sequence quality of anaerobic DNA sample SRR4342133.2 in hypoxic environment.
+
+
+FastQC helped us check the sequence quality of the paired RNA data which was untrimmed and post trimming. In figures 5-8 we can see the quality of the untrimmed RNA samples for to Bacterial RNA belonging to bacteria living in the oxic environments. The GC content reduced to 43% and the sequence length reduced to 834308 after trimming.
+
+As for the bacterial RNA for bacteria living in hypoxic environment Trimming reduced the GC content and reduced the sequence length. The GC content was 43% and the number of sequences for the bacterial RNA for bacteria living in hypoxic environment was 700394. 
+
+
+![Screenshot 2025-05-15 at 13 34 37](https://github.com/user-attachments/assets/41dab803-c68f-4111-a0b0-8f77ecf1d470)
+
+Figure 5. Sequence quality of bacterial RNA sample SRR4342137.1 pre-trimming in oxic environment. 
+
+
+![Screenshot 2025-05-15 at 13 50 37](https://github.com/user-attachments/assets/d010f617-2f0d-4d5e-a3b6-cd2164ae9cad)
+
+Figure 6. Sequence quality of bacterial RNA sample SRR4342137.1 post-trimming in oxic environment. 
+
+
+![Screenshot 2025-05-15 at 13 50 11](https://github.com/user-attachments/assets/dd52bdc9-b2db-45f0-be56-f0991c3aa6d4)
+
+Figure 7. Sequence quality of bacterial RNA sample SRR4342137.2 pre-trimming in oxic environment. 
+
+
+![Screenshot 2025-05-15 at 13 56 51](https://github.com/user-attachments/assets/30d65cbe-9f58-4898-986e-b060227e3e7b)
+
+
+Figure 8. Sequence quality of bacterial RNA sample SRR4342137.2 post-trimming in oxic environment. 
+
+![Screenshot 2025-05-15 at 13 57 22](https://github.com/user-attachments/assets/61ffe631-1a13-4315-aaa2-f55f0f9a54a4)
+
+
+Figure 9. Sequence quality of  bacterial RNA sample SRR4342139.1 pre-trimming in hyoxic environment.
+
+![Screenshot 2025-05-15 at 13 58 02](https://github.com/user-attachments/assets/513e6cec-f5c9-4e7a-9ac3-ee7ca19c090f)
+
+
+Figure 10. Sequence quality of  bacterial RNA sample SRR4342139.1 post-trimming in hyoxic environment.
 
 
 
-Figure 3. Sequence quality of Hypoxic DNA sample SRR4342133.1
+![Screenshot 2025-05-15 at 13 57 45](https://github.com/user-attachments/assets/8527a20d-b209-4dbd-9b57-6d503f435d41)
 
-Figure 4. Sequence quality of Hypoxic DNA sample SRR4342133.2
+
+Figure 11. Sequence quality of bacterial RNA sample SRR4342139.2 pre-trimming in hyoxic environment.
+
+
+
+![Screenshot 2025-05-15 at 13 58 28](https://github.com/user-attachments/assets/3db2fd35-5c80-4c15-b171-78803285b20c)
+
+
+Figure 12. Sequence quality of bacterial RNA sample SRR4342139.2 post-trimming in hyoxic environment.
+
+
+
+In table 1, we can observe statistical information about our assembly such as the contigs, GC content and N50 and L50. 
+
+![Screenshot 2025-05-15 at 14 05 19](https://github.com/user-attachments/assets/b877a06b-c742-4427-ad06-99388b5ca2df)
+
+Table 1. Assembly evaluation using Quast.
+
+
+
+Binning: 
+
+In table 2, each bin and its statistical metrics are included to give an overview of the completeness, GC content and the contamination levels. In the table, only the top bins are observed which include completeness of over 76% and contamination levels under 3%.
+
+
+
+![Screenshot 2025-05-15 at 14 49 57](https://github.com/user-attachments/assets/0e3e78f5-1a52-4f0d-b93c-68c0edb05e28)
+
+Table 2. High quality bins with their contamination level, completeness and GC content. 
+
+In table 3 we can observe the taxonomic rank for each bin with the help of taxonomic ID and the database GTDB. 
+
+
+
+![Screenshot 2025-05-15 at 14 47 21](https://github.com/user-attachments/assets/f0bfd8e4-e764-4357-aea0-9ec80cd56f72)
+
+Table 3. Basic phylogenetic placement of high quality bins.
+
+
+
+
+
+
+
+
+
+
+
+
+**Discussion**
+
+The initial steps were essential for the analysis as pre-processing has a significant importance on the quality of the following analysis. FASTQC plots show us the improved quality of the trimmed sequences as trimming removes the low quality bases to maintain an overall higher quality of the reads. This can be observed for the RNA samples seen in plots 5 to 12. We can observe that the overall quality increase to a value between 28-40 which indicates a higher Phred score when comparing the pre and post trimming with Trimmomatic. The higher the score the higher the accuracy and lower the error rate. The RNA samples had a reduced GC content as well with a reduction of 1% after trimming. The length of the sequences was also reduced due to the removal of the low quality bases. 
+
+During classification of the organisms in the bins it seems like the bacteria identified belongs to different phylums including Actinomycetota which is mostly aerobic bacteria,(Ian et al, 2015). This bacterial species found is UBA8592 sp002380145 in bin 11. Some of the species are not defined in the database. This could be due to insufficient information stored in the database making the database uncertain about the species. It could be due to recent research and lack of documentation of the bacteria. 
+
+
+
+
+Another bacteria found in the high quality bin 5 belong to the Pseudomonadota phylum. This bacteria is 
+
+
+Bin 12 species QWPN01 sp027592945 belongs to Planctomycetota. 
+
+
+
+Bin 24 Marinisomatota prefers low oxygen ie is found in the hypoxic environment (Thrash et al, 2017)
+
+
+
+
+
+
+
+
+
+
+
 
 **References**
+
 1. The Effects: Dead Zones and Harmful Algal Blooms, (2025-02-5), https://www.epa.gov/nutrientpollution/effects-dead-zones-and-harmful-algal-blooms,  visited 2025-05-15
+
 2. Thrash JC, Seitz KW, Baker BJ, Temperton B, Gillies LE, Rabalais NNHenrissat B, Mason OU.2017.Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”. mBio8:10.1128/mbio.01017-17.https://doi.org/10.1128/mbio.01017-17
 
+3.Ian L. Pepper, Terry J. Gentry, Chapter 4 - Earth Environments,
+Editor(s): Ian L. Pepper, Charles P. Gerba, Terry J. Gentry, Environmental Microbiology (Third Edition), Academic Press, 2015, Pages 59-88, ISBN 9780123946263, https://doi.org/10.1016/B978-0-12-394626-3.00004-1.
+
+
+4. 
