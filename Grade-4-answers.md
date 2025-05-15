@@ -49,19 +49,19 @@
 
 **Annotation**
 
-**18.** With a functional annotation, we can attach biological function for a genome or a protein sequenced by a genome. Structural function gives us information about the location and structure of the elements in a genome. 
+** 18. ** With a functional annotation, we can attach biological function for a genome or a protein sequenced by a genome. Structural function gives us information about the location and structure of the elements in a genome. 
 
-**19.** The features detected by the software are the locus tag, ftype, length in base pairs, gene and EC number, COG and product.  The products could be proteins or molecules having an essential role in the bacterial metabolic pathway such as ATP or pyvurate kinase. 
+** 19. ** The features detected by the software are the locus tag, ftype, length in base pairs, gene and EC number, COG and product.  The products could be proteins or molecules having an essential role in the bacterial metabolic pathway such as ATP or pyvurate kinase. 
 
-**20.** Eukaryotic genomes have a large genome and require longer computational time. It is also due to the quality of the genome. The genome contains a lot of repetitive regions causing inaccurate results. Genes can also code for variety of proteins making annotation more complex. 
+** 20. ** Eukaryotic genomes have a large genome and require longer computational time. It is also due to the quality of the genome. The genome contains a lot of repetitive regions causing inaccurate results. Genes can also code for variety of proteins making annotation more complex. 
 
-**21. –** 
+** 21. –** 
 
-**Homology search **
+** Homology search **
 
-**22. – **
+** 22. – **
 
-**23. – **
+** 23. – **
 
 **Phylogenetic placement**
 
@@ -75,15 +75,15 @@
 
 **26. ** The percentage of reads of which map back to the contigs are all below 1% despite the trimmed and quality checked RNA fasta files. 
 
-**27.**  That there wasn’t a proper match between my RNA and the reference genome and the same for the DNA sequences despite quality checks. This is due to the filtering the bins to only high quality bins. From the 26 bins, only 5 met the criteria of over 76% completeness and low percentage contamination. The low mapping is due to the uneven content in each bin where one bin had more information than the other. 
+** 27. **  That there wasn’t a proper match between my RNA and the reference genome and the same for the DNA sequences despite quality checks. This is due to the filtering the bins to only high quality bins. From the 26 bins, only 5 met the criteria of over 76% completeness and low percentage contamination. The low mapping is due to the uneven content in each bin where one bin had more information than the other. 
 
-**28. –**
+** 28. – **
 
 **Read counting**
 
 **29.** The lack of statistical power from differential expression analysis is due to the diversity of the species, since we have a lot of data the errors also increase making it difficult to improve the statistical power. 
 
-**30.** The distribution count per gene is very low for both sample SRR4342137 as seen in plot 1 and sample SRR4342139 as seen in plot 2.  Most genes are not expressed or expressed at a very low rate this could mean that the genes in the oxic and hypoxic conditions aren’t highly expressed.  
+**30.** The distribution count per gene is very low for both sample SRR4342137 as seen in plot 1 and sample SRR4342139 as seen in plot 2.  Most genes are not expressed or expressed at a very low rate this could mean that the genes in the oxic and hypoxic conditions aren’t highly expressed. This could be due to the fact that the trimmed RNA was compared to the 5 prokka files of the best quality bins. This could have caused a mismatch in the comparison and hence the activity analysis only provided information for the best quality bins and not for all the 26 bins found for the genome. 
 
 ![image](https://github.com/user-attachments/assets/f8c9c379-5f98-4b40-b5ca-0f99d1f34098)
 
