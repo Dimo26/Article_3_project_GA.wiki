@@ -1,12 +1,11 @@
 **Introduction**
 
-The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”" describes the different bacteria linages in the northern gulf of Mexico and their metabolic roles in the different environments. The Northern gulf of Mexico is also known as the dead zone. The dead zones are areas with extremely low oxygen to the extent that marine life cannot survive. The causes of the dead zones vary, they could be due to pollution or excessive nutrients causing reduced oxygen or an increase of algae blooming reducing sunlight and consuming the oxygen (EPA, 2025). 
+The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”" by (Cameron et al, 2017) describes the different bacteria linages in the northern gulf of Mexico and their metabolic roles in the different environments. The Northern gulf of Mexico is also known as the dead zone. The dead zones are areas with extremely low oxygen to the extent that marine life cannot survive. The causes of the dead zones vary, they could be due to pollution or excessive nutrients causing reduced oxygen or an increase of algae blooming reducing sunlight for other species and consuming the oxygen in the waters (EPA, 2025). 
 
-In this study, the researchers used bioinformatic methods to identify the bacteria that are present and how they differ when it comes to the survival in the different conditions present in the waters. The scientists discovered bacteria that live in completely oxygen free environments. The results of this research showed that bacteria living in the oxygen free areas are surviving in the dead zone. Confirming that there are bacteria of which manage to survive in the oxygen-free conditions. They breathe using oxygen when they can but nitrogen and sulphur when oxygen isn’t available, (Cameron et all, 2017). 
+In this study, the researchers used bioinformatic methods to identify the bacteria that are present and how they differ when it comes to the survival in the different conditions present in the waters. The scientists discovered bacteria that live in completely oxygen free environments. The results of this research showed that bacteria living in the oxygen free areas are surviving well in the dead zone. Confirming that there are bacteria of which manage to survive in the oxygen-free conditions and that the dead zone is not completely dead. The bacteria found breathe using oxygen when they can but nitrogen and sulphur when oxygen isn’t available, (Cameron et al, 2017). 
 
 **Aim**
 The aim of my project is to compare microbal communities in the low and high dissolved oxygen areas of the dead zone using their metagenomics and metatranscriptomic data.
-
 
 **Methods**
 
@@ -15,28 +14,24 @@ The metagenomics will help me understand the functional and taxonomical informat
 
 The data used come from DNA and RNA samples that originate form oxic and hypoxic environments of the Mexican Gulf. The oxic region is defined as D1 and the hypoxic region is defined as D3. 
 
-Oxic DNA: SRR4342129
-Hypoxic DNA: SRR4342133 
-Oxic RNA: SRR4342137 
-Hypoxic RNA: SRR4342139
+Oxic environment bacterial DNA: SRR4342129
+Hypoxic environment bacterial DNA: SRR4342133 
+Oxic environment bacterial RNA: SRR4342137 
+Hypoxic environment bacterial RNA: SRR4342139
 
-In order to compare the communities in the low and high dissolved oxygen areas I started with pre-processing the reads by checking the quality using FASTQC and trimming the sequences with lower quality. The RNA sequences required trimming and pairing while DNA had a good quality. 
+In order to compare the communities in the low and high dissolved oxygen areas, the initial step is pre-processing the reads by checking the quality using FASTQC and trimming the sequences with lower quality. The RNA sequences required trimming and pairing while DNA had a good quality. 
 
-The next step of the analysis Is to run the assembly using Megahit which is for more complex NGS reads for the metagenomics data. Quast was used to evaluate the quality of the assemblies. 
+The next step of the analysis Is to run the assembly using Megahit which is for more complex NGS reads for the metagenomics data. Quast was used to evaluate the quality of the assemblies. The purpose of the assembly is to merge overlapping sequences into a longer DNA sequence.
 
-To classify the overlapping sequences of the metagenomes assembly i ran metabat to get different bins. 
-
-Binning evaluation was implemented to ensure that binning worked properly and to evaluate the content. The evaluation is carried out statistically by the CheckM software. CheckM compares the GC content and the size of the bins. 
-
-This confirms if the metagenomic bins contain the entire genome or only certain parts of the genome. The input is the grouped metagenomic bins and the output consists of statistical information and quality evaluation reports. The results also show the percentage of completeness and the percentage of contamination for each bin was presented. 
-
+To classify the overlapping sequences of the metagenomes assembly metabat to get different bins. Binning confirms if the metagenomic bins contain the entire genome or only certain parts of the genome. Binning evaluation was implemented to ensure that binning worked properly and to evaluate the content. The evaluation is carried out statistically by the CheckM software. CheckM compares the GC content and the size of the bins. Good quality in bins would be a completeness of over 80% and contamination levels of less than 5%.  
+ 
 Basic phylogenetic placement of bins using taxonomic ID to identify the bacteria found in each bin. The information in the database will be compared to the high quality bins and will be labelled according to the information found in the database. 
 
-Functional annotation to identify biological function to the features found in the genes. The software Prokka is used in online Uppmax for functional annotation. The input is the best quality metagenomic bins and the output is functional gene annotations of already predicted sequences.
+Functional annotation was applied to identify biological function to the features found in the genes. The software Prokka is used in online Uppmax for functional annotation. The input is the best quality metagenomic bins and the output is functional gene annotations of already predicted sequences.
 
-Abundance of different organisms / bins giving information about the abundance of organisms in each bin. The purpose of the method is to determine how common each organism is in each bin. The input is the metagenomics data and the high quality bins. The output data includes files from mapping, statistics of the assembled data and the quantity of the bins.
+Abundance of different organisms / bins giving information about the abundance of organisms in each bin. The purpose of the method is to determine how common each organism is in each bin. The input is the metagenomics data and the high quality bins. The output data includes files from mapping, statistics of the assembled data and the quantity of the bins. The method is implemented using mapping tools BWA for mapping of bacterial DNA from sample 1 and 2 to the bins. Abundance is the percent of mapped reads in the file generated by the software. 
 
-The method is implemented using mapping tools BWA for mapping of bacterial DNA from sample 1 and 2 to the bins. Abundance is the percent of mapped reads in the file generated by the software. 
+The final step of the analysis was analysis of activity. Differential expression is applied to count features using Htseq. Htseq is a python package which helps us count the reads that map to different genes and gene activity. The input is the trimmed RNA reads in step 1 and compare them to the functional gene annotations from step 6 using alignment. The output is the expression level of the bins. The purpose of this is to gain information about expression.
 
 
 **Results**
@@ -141,41 +136,90 @@ In table 3 we can observe the taxonomic rank for each bin with the help of taxon
 Table 3. Basic phylogenetic placement of high quality bins.
 
 
+Abundance results show us how common each organism is in each bin. We can observe the samples, the total reads and the mapped reads and the percentage representing the total mapped reads.   
 
 
+![Screenshot 2025-05-15 at 18 52 44](https://github.com/user-attachments/assets/2d1c5067-ca53-4c69-9221-9a8b5d003831)
+
+Table.4 Abundance of the bacterial species in each bin.
 
 
+The results of expression activity for each bin gives an overview of each species expressed genes and their frequencies. In the following plots the genes expressed for bacterial RNA from oxic and hypoxic environments are presented, with the top 30 genes. 
+
+In bin 5 the top 5 genes expressed are mostly for metabolic regulation, elongation factors and DNA directed RNA polymerase.
+
+![Bin_Bin_5_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/0b2f093c-a831-4a8e-899e-f4ee3a41bec3)
+
+PLot 1. Bin 5 counts of Oxic environment bacterial RNA SRR4342137 genes.
 
 
+In bin 24, there are a few metabolic regulating enzymes, ribosomal proteins and hypothetical proteins. 
 
 
+![Bin_Bin_24_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/4774e853-08e6-4e9b-8fcc-23bad6c52c6c)
+
+Plot 2. Bin 24 count of Oxic environment bacterial RNA SRR4342137 genes.
+
+In bin 25, The top genes expressed represent hypothetical proteins and the remaining are proteins or elongation factors. 
+
+![Bin_Bin_25_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/054bfa46-96b3-40dd-91e8-9cf45b3cfeb8)
+
+Plot 3. Bin 25 countt of Oxic environment bacterial RNA SRR4342137 genes.
+
+In bin 5 for the sample SRR4342139 there is a mix of proteins and elongation factors. 
+
+
+![Bin_Bin_5_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/72faae09-6532-4ca5-adc4-8927a160462e)
+
+Plot 4. Bin 5 count of Hypoxic environment bacterial RNA SRR4342139 genes.
+
+
+For bin 11, the top 5 expressed genes are metabolically related. 
+
+![Bin_Bin_11_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/fc95623e-ce37-4a4e-ba09-29a5da423f64)
+
+Plot 5. Bin 11 count of Hypoxic environment bacterial RNA SRR4342139 genes.
+
+Bin 12 top 5 genes expressed are a mix of proteins and elongation factors. 
+
+![Bin_Bin_12_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/a31848a4-66e6-4e5e-89a9-ff226902ecb3)
+
+
+Plot 6. bin 12 count of Hypoxic environment bacterial RNA SRR4342139 genes.
+
+
+For bin 24 there are vitamin B12 transporters and other proteins present in the top 5 genes expressed. 
+
+![Bin_Bin_24_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/24da2229-7b04-4a12-a2d0-c31ba8ef8591)
+
+Plot 7. Bin 24 count of Hypoxic environment bacterial RNA SRR4342139 genes.
+
+Bin 25 top genes expressed are for of proteins or hypothetical proteins.
+ 
+![Bin_Bin_25_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/30c5f249-2e9c-4586-a529-41f37e2681d5)
+
+
+Plot 8. Bin 25 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
 
 **Discussion**
 
 The initial steps were essential for the analysis as pre-processing has a significant importance on the quality of the following analysis. FASTQC plots show us the improved quality of the trimmed sequences as trimming removes the low quality bases to maintain an overall higher quality of the reads. This can be observed for the RNA samples seen in plots 5 to 12. We can observe that the overall quality increase to a value between 28-40 which indicates a higher Phred score when comparing the pre and post trimming with Trimmomatic. The higher the score the higher the accuracy and lower the error rate. The RNA samples had a reduced GC content as well with a reduction of 1% after trimming. The length of the sequences was also reduced due to the removal of the low quality bases. 
 
-During classification of the organisms in the bins it seems like the bacteria identified belongs to different phylums including Actinomycetota which is mostly aerobic bacteria,(Ian et al, 2015). This bacterial species found is UBA8592 sp002380145 in bin 11. Some of the species are not defined in the database. This could be due to insufficient information stored in the database making the database uncertain about the species. It could be due to recent research and lack of documentation of the bacteria. 
 
+The purpose of assembly is is 
 
+Quast gave an overview of the 
 
+Binning of assembled DNA samples was done to group sequences of which By using the binning software Metabat we can classify the overlapping sequences into different organisms. The output will be grouped metagenomic bins. The purpose of this is to filter and group the different bacteria. By using CheckM we could evaluate the  quality of each bin as seen in table 2. The bins with the highest completeness and lowest contamination where chosen for the remaining steps of the experiment. Low contamination ensures that there will be accurate results and the higher completeness indicates that most of the genes belonging to the genome was recovered in the bin. This ensures that each bin is representing an entire genome.The low contamination ensures that there aren't any organisms besides the main one in the bin interfering with the genome. Hence, the lowest completeness value was 76% and the highest contamination value was 0%. 
 
-Another bacteria found in the high quality bin 5 belong to the Pseudomonadota phylum. This bacteria is 
+During classification of the organisms in the bins it seems like the bacteria identified belongs to different phylums including Actinomycetota which is mostly aerobic bacteria,(Ian et al, 2015). This bacterial species found is UBA8592 sp002380145 in bin 11. Some of the species are not defined in the database. This could be due to insufficient information stored in the database making the database uncertain about the species. It could be due to recent research and lack of documentation of the bacteria. Another bacteria found in the high quality bin 5 belong to the Pseudomonadota phylum. This bacteria is UBA8592 sp002380145 species. Bin 12 species QWPN01 sp027592945 belongs to Planctomycetota. Bin 24 had bacteria belonging to Marinisomatota which prefers low oxygen ie is found in the hypoxic environment (Thrash et al, 2017)
 
+The abundance of all samples where very low due to the low amount of significant bins. Due to the lack of time, other adjustments weren’t done to improve bin quality to gain more information and better alignments making the percentage of aligned and mapped sequences very low due to the fraction of good quality bins 5/26. The bins that had higher contamination and lower completeness could have had more information improving the mapping rate. There could have been a potential unbalance in bin distribution where more valuable information was located in a bin that had lower quality and hence wasn’t considered as significant. 
 
-Bin 12 species QWPN01 sp027592945 belongs to Planctomycetota. 
+Activity analysis seen in plots 1-8 represent the 30 top genes expressed by the bacterial RNA found in oxic and hypoxic environments of the Mexican gulf. The plots for bins 11 and 12 for sample of Oxic environment bacterial RNA SRR4342137. Most the bins regardless of environment they are present expressed genes related to metabolic processes or hypothetical proteins. 
 
-
-
-Bin 24 Marinisomatota prefers low oxygen ie is found in the hypoxic environment (Thrash et al, 2017)
-
-
-
-
-
-
-
-
+**Conclusion**
 
 
 
