@@ -1,4 +1,5 @@
 **Reads quality control**
+
 1.The structure of the FASTQ file includes the sequences and the quality score of the sequence. The format includes 4 lines where the first line includes identifier information about the sequence. The second line includes the sequence itself, the third line includes identifier. The fourth line includes the quality score. The quality is stored in the FASTQ file based on the sequence in the second line. The length of line 4 has an equal length to the sequence in line 2. The quality score determines the likelihood of a base pair being called incorrectly. The higher the score the less likely a base pair is being called incorrectly. An increased score indicates a more reliable sequence of the base pair and hence increased reliability.  The paired reads are identified by 
 
 2.Read pre-processing is a method applied using software for different purposes for processing the data in advance of further analysis. The first part of read pre-processing is checking the quality of the RNA and the DNA using FASTQC software. The results are presented in a report with information about basic statistics, GC content and quality.  To improve the quality of sequences trimming software Trimmomatic is applied. Trimmomatic removes the reads with low quality. This results is sequences with improved quality. The quality of trimmed RNA sequences is controlled again using FastQC to ensure that the quality has improved post trimming. 
@@ -7,6 +8,7 @@
 
 
 **Genome and Metagenome Assembly**
+
 4.To assemble genomic reads means that the reads are merged together to create longer sequences. This is done to merge the overlapping sequences. The output will be contigs. The purpose is to reconstruct sequencing when there is no reference genome. 
 
 5.I get a log containing information about the runs with details about each step. I get an options.json file containing information about the k-list, cleaning rounds and other settings.
@@ -30,27 +32,32 @@
 14.-
 
 **Binning**
+
 15.The bins created using software Metabat are generated to sort and classify the contigs into different organisms.  The output yields metagenomics bins. 
 16.The total number of contigs in my assembly is 191079. The amount of contigs in my 26 bins are 10210 contigs total. 
 a)The numbers don’t add up as it is less than the total of contigs. 
 b)Yes, this is expected as only the best contigs ie the longest ones are chosen for binning. 
 
 **Binning Evaluation**
+
 17.Completeness provides with information about how much of the genome is present. Completeness is high when a bin only contains genome from one organism based on the marker given for the organism. The marker is a genome copy from a linage that is specific to the organisms analysed. If several organisms are found, contamination would be increased as there isn’t only whole genome present. If, however more marker genes are present in a bin the completeness will be high and the contamination would be lower as the other genomes would be recognised by the other maker. 
 
 The contamination values describe if more than one organism is identified in a bin and hence labelled as a contaminant as the marker copy of a gene used as a reference doesn’t align with that said genome.  I believe it does reflect the actual completeness and contamination of the genomes as the previous methods leading to this step have been tailored to give me accurate results. 
 
 **Annotation**
+
 18.With a functional annotation, we can attach biological function for a genome or a protein sequenced by a genome. Structural function gives us information about the location and structure of the elements in a genome. 
 19.The features detected by the software are the locus tag, ftype, length in base pairs, gene and EC number, COG and product.  The products could be proteins or molecules having an essential role in the bacterial metabolic pathway such as ATP or pyvurate kinase. 
 20.Eukaryotic genomes have a large genome and require longer computational time. It is also due to the quality of the genome. The genome contains a lot of repetitive regions causing inaccurate results. Genes can also code for variety of proteins making annotation more complex. 
 21.– 
 
 **Homology search **
+
 22.– 
 23.– 
 
 **Phylogenetic placement**
+
 24.The taxonomic IDs that I got where 
 a)To improve them I could include high quality bins only instead of all the bins to get the bins with less contamination and more completeness. This provides us with overall higher quality and increased reliability of the results. 
 b) This implies that there were more than one organism in a bin causing confusion due to the high contamination rate and the low completeness. 
@@ -67,8 +74,10 @@ Mapping
 
 
 
-Read counting 
-29.The lack of statistical power from differential expression analysis is due to the diversity of the species and the since we have a lot of data the errors also increase making it difficult 
+**Read counting**
+
+29.The lack of statistical power from differential expression analysis is due to the diversity of the species, since we have a lot of data the errors also increase making it difficult to improve the statistical power. 
+
 30.The distribution count per gene is very low for both sample SRR4342137 as seen in plot 1 and sample SRR4342139 as seen in plot 2.  Most genes are not expressed or expressed at a very low rate this could mean that the genes in the oxic and hypoxic conditions aren’t highly expressed.  
 
 ![image](https://github.com/user-attachments/assets/f8c9c379-5f98-4b40-b5ca-0f99d1f34098)
