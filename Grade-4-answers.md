@@ -28,14 +28,19 @@
 **Assembly evaluation **
 
 12.The plots given by QUAST give statistical information about the assembled genome in a report. The report includes information about contigs such as the lengths, GC content, total length and the largest contig. The plots in the report give information about the cumulative length, GC content in percent and a histogram representing the final contigs GC content. 
+
 13.- 
+
 14.-
 
 **Binning**
 
 15.The bins created using software Metabat are generated to sort and classify the contigs into different organisms.  The output yields metagenomics bins. 
+
 16.The total number of contigs in my assembly is 191079. The amount of contigs in my 26 bins are 10210 contigs total. 
+
 a)The numbers don’t add up as it is less than the total of contigs. 
+
 b)Yes, this is expected as only the best contigs ie the longest ones are chosen for binning. 
 
 **Binning Evaluation**
@@ -47,31 +52,34 @@ The contamination values describe if more than one organism is identified in a b
 **Annotation**
 
 18.With a functional annotation, we can attach biological function for a genome or a protein sequenced by a genome. Structural function gives us information about the location and structure of the elements in a genome. 
+
 19.The features detected by the software are the locus tag, ftype, length in base pairs, gene and EC number, COG and product.  The products could be proteins or molecules having an essential role in the bacterial metabolic pathway such as ATP or pyvurate kinase. 
+
 20.Eukaryotic genomes have a large genome and require longer computational time. It is also due to the quality of the genome. The genome contains a lot of repetitive regions causing inaccurate results. Genes can also code for variety of proteins making annotation more complex. 
+
 21.– 
 
 **Homology search **
 
 22.– 
+
 23.– 
 
 **Phylogenetic placement**
 
-24.The taxonomic IDs that I got where 
-a)To improve them I could include high quality bins only instead of all the bins to get the bins with less contamination and more completeness. This provides us with overall higher quality and increased reliability of the results. 
+24.The taxonomic IDs that I got where bacteria names included for each high quality bin. 
+
+a)To improve the bins I could include high quality bins only instead of all the bins to get the bins with less contamination and more completeness. This provides us with overall higher quality and increased reliability of the results. 
+
 b) This implies that there were more than one organism in a bin causing confusion due to the high contamination rate and the low completeness. 
-Mapping
+
 25. Sam is sequence alignment map and BAM is binary aligned map which is a more compressed form of SAM. SAM file can include a header and a sequence aligned following that header. BAM files are compressed SAM files which is very useful when there are large files of which we want to analyse and apply using different bioinformatics tools in the command line. 
+
 26. The percentage of reads of which map back to the contigs are all below 1% despite the trimmed and quality checked RNA fasta files. 
+
 27. That there wasn’t a proper match between my RNA and the reference genome and the same for the DNA sequences despite quality checks. This is due to the filtering the bins to only high quality bins. From the 26 bins, only 5 met the criteria of over 76% completeness and low percentage contamination. The low mapping is due to the uneven content in each bin where one bin had more information than the other. 
+
 28.–
-
-
-
-
-
-
 
 
 **Read counting**
