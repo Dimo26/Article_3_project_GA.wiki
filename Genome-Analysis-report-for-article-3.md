@@ -201,7 +201,8 @@ For bin 24 there are vitamin B12 transporters and other proteins present in the 
 
 Plot 7. Bin 24 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
-Bin 25 top genes expressed are for of proteins or hypothetical proteins. 
+Bin 25 top genes expressed are for of proteins or hypothetical proteins. CCAGCIOB_00819,hypothetical protein with expression level at 161,
+CCAGCIOB_00371,Elongation factor Tu with expression level at  81, CCAGCIOB_00552,Chaperone protein DnaK with expression level at 66, CCAGCIOB_00379,hypothetical protein with expression level at  61 and CCAGCIOB_01097,hypothetical protein with expression level at 56. 
  
 ![Bin_Bin_25_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/30c5f249-2e9c-4586-a529-41f37e2681d5)
 
