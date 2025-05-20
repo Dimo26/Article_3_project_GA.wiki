@@ -175,20 +175,19 @@ Plot 3. Bin 25 countt of Oxic environment bacterial RNA SRR4342137 genes.
 
 
 
-In bin 5 for the sample SRR4342139 there is a mix of proteins and elongation factors. 
-
+In bin 5 for the sample SRR4342139 there is a mix of proteins and elongation factors. BHCIGGAB_01641,Alpha-keto acid-binding periplasmic protein TakP with the highest expression level 63. BHCIGGAB_01270,60 kDa chaperonin with expression level at 50, BHCIGGAB_01630,hypothetical protein with expression level at 48, BHCIGGAB_00039,Elongation factor Tu with expression level at 46 and BHCIGGAB_00226,hypothetical protein with the lowest expression level 35.
 
 ![Bin_Bin_5_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/72faae09-6532-4ca5-adc4-8927a160462e)
 
 Plot 4. Bin 5 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
-For bin 11, the top 5 expressed genes are metabolically related. 
+For bin 11, the top 5 expressed genes are metabolically related. LMKCFCHA_01397,F420H(2)-dependent quinone reductase with the highest expression level 215, LMKCFCHA_00352,Dipeptidyl aminopeptidase 4 with expression level at 47, LMKCFCHA_01409,Endoribonuclease YbeY with expression level at 36, LMKCFCHA_01086,hypothetical protein with expression level at 19 and LMKCFCHA_00838,DNA-directed RNA polymerase subunit beta’ with the lowest expression level for the bin at 16.
 
 ![Bin_Bin_11_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/fc95623e-ce37-4a4e-ba09-29a5da423f64)
 
 Plot 5. Bin 11 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
-Bin 12 top 5 genes expressed are a mix of proteins and elongation factors. 
+Bin 12 top 5 genes expressed are a mix of proteins and elongation factors with the lowest expression levels overall. KJLHLKDC_01692,60 kDa chaperonin 1 with the highest expression level at 15,  KJLHLKDC_02335,hypothetical protein with expression level 11 , KJLHLKDC_01191,60 kDa chaperonin 1with expression level 8, KJLHLKDC_01460,Elongation factor Tu with expression level 7 and KJLHLKDC_02231,hypothetical protein with the lowest expression level at 6. 
 
 ![Bin_Bin_12_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/a31848a4-66e6-4e5e-89a9-ff226902ecb3)
 
@@ -196,13 +195,13 @@ Bin 12 top 5 genes expressed are a mix of proteins and elongation factors.
 Plot 6. bin 12 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
 
-For bin 24 there are vitamin B12 transporters and other proteins present in the top 5 genes expressed. 
+For bin 24 there are vitamin B12 transporters and other proteins present in the top 5 genes expressed. AAMAPFHA_00975,30S ribosomal protein S19 with expression level at 105, AAMAPFHA_00288,hypothetical protein with expression level 96, AAMAPFHA_00262,Chaperone protein DnaK with expression 46, AAMAPFHA_00752,Vitamin B12 transporter BtuB with expression level 43 and the lowest expressed gene AAMAPFHA_00530,Lon protease 2 with an expression level of 43. 
 
 ![Bin_Bin_24_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/24da2229-7b04-4a12-a2d0-c31ba8ef8591)
 
 Plot 7. Bin 24 count of Hypoxic environment bacterial RNA SRR4342139 genes.
 
-Bin 25 top genes expressed are for of proteins or hypothetical proteins.
+Bin 25 top genes expressed are for of proteins or hypothetical proteins. 
  
 ![Bin_Bin_25_counts_39_top30_genes_barplot](https://github.com/user-attachments/assets/30c5f249-2e9c-4586-a529-41f37e2681d5)
 
