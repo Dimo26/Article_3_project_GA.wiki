@@ -143,34 +143,37 @@ Abundance results show us how common each organism is in each bin. We can observ
 
 ![Screenshot 2025-05-20 at 14 34 21](https://github.com/user-attachments/assets/4a3a8c26-ae79-45d5-8f8d-53588814ce9d)
 
+Table.4 Abundance of the bacterial species in each bin for DNA sample SRR4342129.
 
-Table.4 Abundance of the bacterial species in each bin for sample 29.
 
 ![Screenshot 2025-05-20 at 14 35 09](https://github.com/user-attachments/assets/c8c41ffb-af57-4ace-a119-ed272571938f)
 
-Table.5 Abundance of the bacterial species in each bin for sample 33.
+Table.5 Abundance of the bacterial species in each bin for DNA sample SRR4342133.
 
 The results of expression activity for each bin gives an overview of each species expressed genes and their frequencies. In the following plots the genes expressed for bacterial RNA from oxic and hypoxic environments are presented, with the top 30 genes. 
 
-In bin 5 the top 5 genes expressed are mostly for metabolic regulation, elongation factors and DNA directed RNA polymerase.
+In bin 5 the top 5 genes expressed are mostly for metabolic regulation, elongation factors and DNA directed RNA polymerase. BHCIGGAB_01270 — 60 kDa chaperonin which is the highest expressed with an expression level at 40. BHCIGGAB_02044 — D-alanyl-D-alanine carboxypeptidase DacC with expression level 33. BHCIGGAB_00039 which is an  Elongation factor Tu was expressed 12 times. BHCIGGAB_00030  which is DNA-directed RNA polymerase subunit beta’ was expressed 9 times similar to BHCIGGAB_01145 — Ribulose bisphosphate carboxylase large chain 1.
+
 
 ![Bin_Bin_5_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/0b2f093c-a831-4a8e-899e-f4ee3a41bec3)
 
 PLot 1. Bin 5 counts of Oxic environment bacterial RNA SRR4342137 genes.
 
 
-In bin 24, there are a few metabolic regulating enzymes, ribosomal proteins and hypothetical proteins. 
+In bin 24, there are a few metabolic regulating enzymes, ribosomal proteins and hypothetical proteins.  AAMAPFHA_00975,30S which is a ribosomal protein S19 with the highest expression level, 96. AAMAPFHA_00871,hypothetical protein expression level 42, AAMAPFHA_00262,Chaperone protein DnaK expression level 18, AAMAPFHA_01192,ADP-heptose--LPS heptosyltransferase 2 with expression level 16 and finally, AAMAPFHA_01175,60kDa chaperonin with the lowest expression level 11. 
 
 
 ![Bin_Bin_24_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/4774e853-08e6-4e9b-8fcc-23bad6c52c6c)
 
 Plot 2. Bin 24 count of Oxic environment bacterial RNA SRR4342137 genes.
 
-In bin 25, The top genes expressed represent hypothetical proteins and the remaining are proteins or elongation factors. 
+In bin 25, The top genes expressed represent hypothetical proteins and the remaining are proteins or elongation factors.The gene CCAGCIOB_00819 has the highest expression level at 474, CCAGCIOB_00379 has a high expression level of 184. The Chaperone protein DnaK, encoded by CCAGCIOB_00552, is expressed at 67. An additional hypothetical protein, CCAGCIOB_00082 with lower expression level of 52, while CCAGCIOB_00371, coding for Elongation factor Tu, is expressed at 45. 
 
 ![Bin_Bin_25_counts_37_top30_genes_barplot](https://github.com/user-attachments/assets/054bfa46-96b3-40dd-91e8-9cf45b3cfeb8)
 
 Plot 3. Bin 25 countt of Oxic environment bacterial RNA SRR4342137 genes.
+
+
 
 In bin 5 for the sample SRR4342139 there is a mix of proteins and elongation factors. 
 
@@ -219,7 +222,7 @@ During classification of the organisms in the bins it seems like the bacteria id
 
 The abundance of all samples where very low due to the low amount of significant bins. Due to the lack of time, other adjustments weren’t done to improve bin quality to gain more information and better alignments making the percentage of aligned and mapped sequences very low due to the fraction of high quality bins. This gave us 5 out of 26 bins with high quality. The bins that had higher contamination and lower completeness could have had more information which could have had an impact to improve the mapping rate. There could have been a potential unbalance in bin distribution where more valuable information was located in a bin that had lower quality and hence wasn’t considered as significant. 
 
-Activity analysis seen in plots 1-8 represent the 30 top genes expressed by the bacterial RNA found in oxic and hypoxic environments of the Mexican gulf. The plots for bins 11 and 12 for sample of oxic environment bacterial RNA SRR4342137 were empty and indicated that these samples had no genes expressed for the oo. When we compare this to the abundance seen in table 4 we can observe that the DNA of bacteria found in oxic enviroments where lower compared  Most bins, regardless of environment they are present expressed genes related to metabolic processes or hypothetical proteins. 
+Activity analysis seen in plots 1-8 represent the 30 top genes expressed by the bacterial RNA found in oxic and hypoxic environments of the Mexican gulf. The plots for bins 11 and 12 for sample of oxic environment bacterial RNA SRR4342137 were empty and indicated that these samples had no expressed genes present. When we compare this to the abundance seen in table 4 and in table 5 we can observe that the DNA of bacteria found in oxic enviroments where lower compared  Most bins, regardless of environment they are present expressed genes related to metabolic processes or hypothetical proteins. 
 
 **Conclusion**
 
