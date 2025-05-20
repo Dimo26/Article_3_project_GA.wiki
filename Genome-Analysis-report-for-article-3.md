@@ -138,10 +138,17 @@ Table 3. Basic phylogenetic placement of high quality bins.
 Abundance results show us how common each organism is in each bin. We can observe the samples, the total reads and the mapped reads and the percentage representing the total mapped reads.   
 
 
-![Screenshot 2025-05-15 at 18 52 44](https://github.com/user-attachments/assets/2d1c5067-ca53-4c69-9221-9a8b5d003831)
 
-Table.4 Abundance of the bacterial species in each bin.
 
+
+![Screenshot 2025-05-20 at 14 34 21](https://github.com/user-attachments/assets/4a3a8c26-ae79-45d5-8f8d-53588814ce9d)
+
+
+Table.4 Abundance of the bacterial species in each bin for sample 29.
+
+![Screenshot 2025-05-20 at 14 35 09](https://github.com/user-attachments/assets/c8c41ffb-af57-4ace-a119-ed272571938f)
+
+Table.5 Abundance of the bacterial species in each bin for sample 33.
 
 The results of expression activity for each bin gives an overview of each species expressed genes and their frequencies. In the following plots the genes expressed for bacterial RNA from oxic and hypoxic environments are presented, with the top 30 genes. 
 
