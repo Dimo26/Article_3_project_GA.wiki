@@ -1,6 +1,6 @@
 **Reads quality control**
 
-1. The structure of the FASTQ file includes the sequences and the quality score of the sequence. The format includes 4 lines where the first line includes identifier information about the sequence. The second line includes the sequence itself, the third line includes identifier. The fourth line includes the quality score. The quality is stored in the FASTQ file based on the sequence in the second line. The length of line 4 has an equal length to the sequence in line 2. The quality score determines the likelihood of a base pair being called incorrectly. The higher the score the less likely a base pair is being called incorrectly. An increased score indicates a more reliable sequence of the base pair and hence increased reliability.  The paired reads are identified by 
+1. The structure of the FASTQ file includes the sequences and the quality score of the sequence. The format includes 4 lines where the first line includes identifier information about the sequence. The second line includes the sequence itself, the third line includes identifier. The fourth line includes the quality score. The quality is stored in the FASTQ file based on the sequence in the second line. The length of line 4 has an equal length to the sequence in line 2. The quality score determines the likelihood of a base pair being called incorrectly. The higher the score the less likely a base pair is being called incorrectly. An increased score indicates a more reliable sequence of the base pair and hence increased reliability. 
 
 2. Read pre-processing is a method applied using software for different purposes for processing the data in advance of further analysis. The first part of read pre-processing is checking the quality of the RNA and the DNA using FASTQC software. The results are presented in a report with information about basic statistics, GC content and quality.  To improve the quality of sequences trimming software Trimmomatic is applied. Trimmomatic removes the reads with low quality. This results is sequences with improved quality. The quality of trimmed RNA sequences is controlled again using FastQC to ensure that the quality has improved post trimming. 
 
@@ -8,17 +8,17 @@
 
 **Genome and Metagenome Assembly**
 
-4. To assemble genomic reads means that the reads are merged together to create longer sequences. This is done to merge the overlapping sequences. The output will be contigs. The purpose is to reconstruct sequencing when there is no reference genome. 
+4. To assemble genomic reads means that the reads are merged together to create longer sequences. This is done to merge the overlapping sequences. The output will be assembled genomes contigs. The purpose is to reconstruct sequencing when there is no reference genome. 
 
-5. I get a log containing information about the runs with details about each step. I get an options.json file containing information about the k-list, cleaning rounds and other settings.
+5. I get a log containing information about the runs with details about each step. I get an options.json file containing information about the k-list, cleaning rounds and other settings. Using Quast for assembly evaluation I get information about the N50 and the L50, amount of contigs, length of the contigs and the percentage of GC content. 
 
-6. The first steps of pre processing and assembly using Megahit generate informative output about the assembly as the data used has a high quality a
+6. The first steps of pre-processing and assembly using Megahit generate informative output about the assembly as the data used has a high quality a
 
 7. The amount of contigs expected where many as this indicates that the assembly has worked properly. The amount of contigs obtained for my sample is 191079. 
 
-8. Contigs are made from overlapping sequences to make a continuous sequence. They are made from different paths. Untigs are unique contigs made from a clear path.   Scaffolds are several contigs linked together creating a longer sequence with potential gaps. 
+8. Contigs are made from overlapping sequences to make a continuous sequence. They are made from different paths. Untigs are unique contigs made from a clear path. Scaffolds are several contigs linked together creating a longer sequence with potential gaps. 
 
-9. Yes as other assemblers are made for different lengths of reads and megahit is used for large data and using a different assembler may influence the results of the assembly and cause inaccurate results. 
+9. No, other assemblers are made for different lengths of reads and megahit is used for large data and using a different assembler may influence the results of the assembly and cause inaccurate results. This could be due to missing regions of the sequences or simply are designed for shorter or longer reads which can cause inaccurate statistics. 
 
 10. This means that 98% percent of the genome has been sequenced at a depth of 40X. Where the depth entails that the bases are read 40x. 
 
@@ -54,15 +54,15 @@ b) Yes, this is expected as only the best contigs ie the longest ones are chosen
 
 24. The taxonomic IDs that I got where bacteria names included for each high quality bin. 
 
-a) To improve the bins I could include high quality bins only instead of all the bins to get the bins with less contamination and more completeness. This provides us with overall higher quality and increased reliability of the results. 
+a) To improve the bins I could include high quality bins only instead of all the bins to get the bins with less contamination and more completeness. This provides us with overall higher quality and increased reliability of the results. Improving the bins means we need to change the parameters and redo binning to gain better distribution in the bins so we can have an increased amount of high quality bins. By applying this method, we can gain more information about more species and can compare the species living in the oxic and hypoxic environments of the Mexican Gulf. 
 
-b) This implies that there were more than one organism in a bin causing confusion due to the high contamination rate and the low completeness. 
+b) This implies that there were more than one organism genetic material in a bin causing confusion due to the high contamination rate and the low completeness. There could also be a new species not added to the databases making the database choose a similar species due to conserved regions. 
 
-25. Sam is sequence alignment map and BAM is binary aligned map which is a more compressed form of SAM. SAM file can include a header and a sequence aligned following that header. BAM files are compressed SAM files which is very useful when there are large files of which we want to analyse and apply using different bioinformatics tools in the command line. 
+25. Sam is sequence alignment map and BAM is binary aligned map which is a more compressed form of SAM. SAM file can include a header and a sequence aligned following that header. BAM files are compressed SAM files which is very useful when there are large files of which we want to analyse and apply using different bioinformatics tools in the command line.
 
 26. The percentage of reads of which map back to the contigs are all below 1% despite the trimmed and quality checked RNA fasta files. 
 
-27. That there wasn’t a proper match between my RNA and the reference genome and the same for the DNA sequences despite quality checks. This is due to the filtering the bins to only high quality bins. From the 26 bins, only 5 met the criteria of over 76% completeness and low percentage contamination. The low mapping is due to the uneven content in each bin where one bin had more information than the other. 
+27. That there wasn’t a proper match between my RNA and the reference genome and the same for the DNA sequences despite quality checks. This is due to the filtering the bins to only high quality bins. From the 26 bins, only 5 met the criteria of over 76% completeness and low contamination percentage. The low mapping is due to the uneven content in each bin where one bin had more information than the other. By repeating the analysis and changing the k-parameters maybe we can achieve improved results for the bins. 
 
 **Read counting**
 
